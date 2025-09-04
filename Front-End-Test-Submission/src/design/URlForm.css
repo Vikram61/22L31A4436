@@ -1,0 +1,73 @@
+.urlform-container {
+  padding: 2rem;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.urlform-title {
+  margin-bottom: 1.5rem;
+  font-weight: 700 !important;
+  font-size: 1.4rem !important;
+  text-align: center;
+  background: linear-gradient(90deg, #1976d2, #42a5f5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.urlform-input-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+  gap: 10px;
+}
+
+.urlform-input {
+  background: #fff;
+  border-radius: 8px;
+}
+
+.urlform-input.small {
+  width: 30%;
+}
+
+.urlform-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.add-icon {
+  color: #42a5f5;
+  transition: transform 0.2s ease;
+}
+.add-icon:hover {
+  transform: scale(1.2);
+}
+
+.remove-icon {
+  color: #f44336;
+  transition: transform 0.2s ease;
+}
+.remove-icon:hover {
+  transform: rotate(15deg) scale(1.2);
+}
+
+.urlform-submit {
+  background: linear-gradient(90deg, #1976d2, #42a5f5) !important;
+  font-weight: 700 !important;
+  padding: 0.6rem 1.5rem !important;
+  border-radius: 30px !important;
+  box-shadow: 0 5px 15px rgba(25, 118, 210, 0.4);
+  transition: transform 0.2s ease;
+}
+.urlform-submit:hover {
+  transform: translateY(-2px);
+}
+
+.urlform-alert {
+  font-weight: 600;
+}

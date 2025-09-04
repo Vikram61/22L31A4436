@@ -1,0 +1,38 @@
+.urllist-container {
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: 8px;
+  background: #ffffff;
+  border: 1px solid #ddd;
+}
+
+.urllist-title {
+  font-weight: 600 !important;
+  font-size: 1.2rem !important;
+  margin-bottom: 12px !important;
+  color: #333;
+}
+
+.urllist-item {
+  border-bottom: 1px solid #eee;
+  padding: 10px 0;
+}
+
+.urllist-item:last-child {
+  border-bottom: none;
+}
+
+.urllist-link {
+  text-decoration: none;
+  font-weight: 500;
+  color: #1976d2;
+}
+
+.urllist-link:hover {
+  text-decoration: underline;
+}
+
+.urllist-text {
+  font-size: 0.9rem;
+  color: #555;
+}
